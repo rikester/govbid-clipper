@@ -1,0 +1,10 @@
+{
+  "name": "govbid-clipper",
+  "version": "1.0.0",
+  "description": "GovBid Clipper Chrome Extension + unit tests",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

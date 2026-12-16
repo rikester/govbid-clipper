@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "GovBid Clipper — SAM.gov & Grants.gov Bid Tracker",
+  "version": "1.0.0",
+  "description": "1-click save SAM.gov & Grants.gov solicitations into a clean side-panel pipeline with deadline countdowns and CSV export.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open GovBid Clipper",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

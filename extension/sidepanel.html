@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GovBid Clipper</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>GovBid Clipper</h1>
+      <p class="sub">SAM.gov &amp; Grants.gov Pipeline</p>
+    </div>
+    <span id="tierBadge" class="badge">Free (10 max)</span>
+  </header>
+
+  <section class="actions">
+    <button id="clipBtn" class="btn btn-primary" type="button">+ Clip Current Tab</button>
+    <button id="exportBtn" class="btn btn-sec" type="button">Export CSV</button>
+  </section>
+
+  <div id="statusMsg" class="status" role="status" aria-live="polite"></div>
+
+  <details class="manual">
+    <summary>Quick-Add Manually</summary>
+    <form id="manualForm" class="manual-form">
+      <input id="mTitle" type="text" placeholder="Solicitation / Grant Title *" required />
+      <input id="mAgency" type="text" placeholder="Agency (e.g. DoD, NSF, DOE)" />
+      <div class="row-2">
+        <input id="mDeadline" type="text" placeholder="Deadline (e.g. 2027-02-01)" />
+        <input id="mAward" type="text" placeholder="Est. Award (e.g. $500k)" />
+      </div>
+      <button class="btn btn-sec" type="submit">Add to Pipeline</button>
+    </form>
+  </details>
+
+  <section class="filters">
+    <input id="searchInput" type="search" placeholder="Filter saved bids..." aria-label="Filter saved bids" />
+    <select id="statusFilter" aria-label="Filter by status">
+      <option value="ALL">All</option>
+      <option value="Reviewing">Reviewing</option>
+      <option value="Go / Bidding">Go / Bidding</option>
+      <option value="Submitted">Submitted</option>
+      <option value="Won">Won</option>
+      <option value="No-Go">No-Go</option>
+    </select>
+  </section>
+
+  <main id="list" class="list"></main>
+
+  <footer class="upsell">
+    <div class="upsell-title">Want AI Go/No-Go briefs emailed daily?</div>
+    <p class="upsell-copy">Get pre-scored SAM.gov &amp; Grants.gov matches every morning ($99/mo).</p>
+    <div class="upsell-links">
+      <a class="link-btn" href="https://rikester.github.io/grant-radar-alerts/" target="_blank" rel="noopener noreferrer">Open Grant Radar</a>
+      <a class="link-btn sec" href="https://rikester.github.io/govbid-clipper/" target="_blank" rel="noopener noreferrer">Upgrade Pro ($29/mo)</a>
+    </div>
+  </footer>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
