@@ -19,3 +19,8 @@
 1. Go to `https://chrome.google.com/webstore/devconsole` and pay the one-time **\$5** Chrome Web Store developer registration fee.
 2. Click **New Item** → upload `dist/govbid-clipper-v1.0.0.zip`.
 3. Paste the listing copy, permission justifications, and Privacy Policy URL (`https://rikester.github.io/govbid-clipper/privacy.html`), then click **Submit for review**.
+
+## Ready-to-Upload Store Graphics (`store-assets/`)
+- **Small Promo Tile (440x280 RGB PNG):** `store-assets/promo-tile-440x280.png`
+- **Screenshot 1 (1280x800 RGB PNG):** `store-assets/screenshot-1-pipeline-1280x800.png`
+- **Screenshot 2 (1280x800 RGB PNG):** `store-assets/screenshot-2-export-1280x800.png`
